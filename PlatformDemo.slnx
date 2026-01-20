@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Platform.Web/Platform.Web.csproj" Id="5e056cb1-1183-44eb-92f6-0f8160fdaf47" />
+  <Project Path="PlatformDemo.Web/PlatformDemo.csproj" Id="074d066e-e4c4-4567-b517-bf9d7106b90e" />
+</Solution>
